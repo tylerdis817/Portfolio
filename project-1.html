@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Synchronized Banking Simulation — Java Threads — Tyler DiScala</title>
+  <meta name="description" content="Project page for a synchronized banking simulation built with Java threads and concurrency controls." />
+  <link rel="preload" href="styles.css" as="style" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html" aria-label="Back to home">Tyler DiScala</a>
+    </div>
+    <nav aria-label="Breadcrumb" class="breadcrumb">
+      <div class="container">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Synchronized Banking Simulation</li>
+        </ol>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="section">
+      <div class="container">
+        <article class="panel">
+          <p class="eyebrow">Project</p>
+          <h1>Synchronized Banking Simulation — Java Threads</h1>
+          <p class="meta">CNT 4714 • Java • Concurrency</p>
+
+          <figure class="hero-figure">
+            <img src="assets/project1.jpg" alt="Diagram representing a multi-threaded banking simulation with synchronized account access" />
+            <figcaption class="muted">A project centered on safe concurrency, controlled access to shared state, and transaction integrity.</figcaption>
+          </figure>
+
+          <h2>Overview</h2>
+          <p>
+            This project focused on building a thread-safe banking simulator in Java where depositor and withdrawal agents acted on shared account data.
+            The core challenge was ensuring accuracy and consistency while multiple threads accessed the same resources at the same time.
+          </p>
+
+          <h2>Key Responsibilities</h2>
+          <ul class="detail-list">
+            <li>Designed the application structure around synchronized access to account data.</li>
+            <li>Implemented concurrent agent behavior while protecting critical sections from race conditions.</li>
+            <li>Used transaction logging to trace activity and help validate the correctness of system behavior.</li>
+            <li>Tested edge cases involving rapid transaction activity and shared-state contention.</li>
+          </ul>
+
+          <h2>What I Learned</h2>
+          <ul class="detail-list">
+            <li>How Java thread synchronization helps preserve data integrity in concurrent systems.</li>
+            <li>How race conditions can emerge when multiple workers access shared data without proper control.</li>
+            <li>How logging and deterministic testing improve debugging and verification in concurrent applications.</li>
+          </ul>
+
+          <p><a class="button" href="index.html">← Back to Portfolio</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container small">
+      <p>© <span id="year"></span> Tyler Joseph DiScala.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
